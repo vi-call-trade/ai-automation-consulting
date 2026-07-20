@@ -1,0 +1,43 @@
+name: Заявка на консультацию
+description: Коротко опишите задачу — мы разберём возможный сценарий автоматизации
+title: "Заявка: "
+labels:
+  - consultation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за интерес! Ответьте на три коротких вопроса — этого достаточно для первого разбора.
+  - type: input
+    id: company
+    attributes:
+      label: Компания или сфера
+      placeholder: Например, интернет-магазин
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Какой процесс хотите улучшить
+      description: Что сейчас делается вручную, долго или с ошибками?
+      placeholder: Опишите задачу в нескольких предложениях
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Как с вами связаться
+      description: Email, Telegram или другой удобный контакт
+      placeholder: Ваш контакт
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: На каком вы этапе
+      options:
+        - Только изучаем возможности
+        - Уже выбрали процесс
+        - Есть прототип, нужна помощь с запуском
+    validations:
+      required: true
